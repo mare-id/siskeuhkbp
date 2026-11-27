@@ -1,5 +1,5 @@
 # Panduan Modul Badan Audit Huria
-## SIKU HKBP Ressort Hutaraja (Pemeriksaan Internal & Opname Kas)
+## SISKEU HKBP Ressort Hutaraja (Pemeriksaan Internal & Opname Kas)
 
 ---
 

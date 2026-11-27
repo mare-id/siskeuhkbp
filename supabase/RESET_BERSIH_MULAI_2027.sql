@@ -1,5 +1,5 @@
 -- =============================================================================
--- SIKU HKBP - RESET BERSIH DATA LATIHAN & MULAI RESMI TAHUN 2027
+-- SISKEU HKBP - RESET BERSIH DATA LATIHAN & MULAI RESMI TAHUN 2027
 -- =============================================================================
 -- KAPAN DIJALANKAN:
 --   Jalankan skrip ini di Supabase -> SQL Editor SETELAH seluruh pelatihan selesai,
@@ -22,7 +22,7 @@
 --
 -- CATATAN PENTING SETELAH MENJALANKAN SQL INI:
 --   1. Buka folder Google Drive bukti transaksi, lalu hapus manual foto/PDF contoh latihan.
---   2. Muat ulang (Refresh) browser aplikasi SIKU agar data terbaru termuat.
+--   2. Muat ulang (Refresh) browser aplikasi SISKEU agar data terbaru termuat.
 --   3. Bendahara mulai input Saldo Awal resmi per 31 Des 2026 di menu "Pembukaan Buku".
 -- =============================================================================
 

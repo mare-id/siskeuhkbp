@@ -1,5 +1,5 @@
 -- =============================================================================
--- SIKU HKBP Hutaraja - Migration 03c: Laporan Semester & LPJ Tahunan (ISAK 35)
+-- SISKEU HKBP Hutaraja - Migration 03c: Laporan Semester & LPJ Tahunan (ISAK 35)
 -- =============================================================================
 -- Migrasi ini aman dijalankan di atas schema.sql, migration_04_saldo_awal.sql,
 -- migration_03a_data_lpj.sql, dan migration_03b_audit.sql.

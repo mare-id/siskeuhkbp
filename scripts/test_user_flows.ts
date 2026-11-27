@@ -2,7 +2,7 @@
  * @license
  * SPDX-License-Identifier: Apache-2.0
  * 
- * End-to-End Workflow Testing for SIKU HKBP:
+ * End-to-End Workflow Testing for SISKEU HKBP:
  * - Pencatatan Transaksi & Sentralisasi 55%/45%
  * - Alokasi Pos Pengecualian 100% Huria
  * - Proteksi Saldo Negatif (Block Negative Balance)
@@ -34,7 +34,7 @@ function check(passed: boolean, name: string, details?: string) {
 }
 
 console.log('\n=============================================================');
-console.log(' PENGUJIAN WORKFLOW END-TO-END APLIKASI SIKU HKBP');
+console.log(' PENGUJIAN WORKFLOW END-TO-END APLIKASI SISKEU HKBP');
 console.log('=============================================================\n');
 
 // State simulasi

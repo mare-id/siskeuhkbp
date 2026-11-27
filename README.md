@@ -1,4 +1,4 @@
-# SIKU HKBP Hutaraja (Sistem Informasi Keuangan HKBP Ressort Hutaraja)
+# SISKEU HKBP Hutaraja (Sistem Informasi Keuangan HKBP Ressort Hutaraja)
 
 Aplikasi web modern, bersih, ramah, dan mobile-first untuk pencatatan keuangan multi-bendahara seksi, alur persetujuan ketua seksi, penutupan buku bulanan, rekonsiliasi kas, serta pencetakan laporan keuangan resmi dan Laporan Pertanggungjawaban (LPJ) dengan kop surat gereja HKBP Ressort Hutaraja.
 
@@ -23,7 +23,7 @@ Aplikasi web modern, bersih, ramah, dan mobile-first untuk pencatatan keuangan m
 
 ### 1. Membuat Project Supabase
 1. Buka [supabase.com](https://supabase.com) dan login/daftar akun.
-2. Klik **New Project**, pilih nama organisasi dan beri nama project: `siku-hkbp-hutaraja`.
+2. Klik **New Project**, pilih nama organisasi dan beri nama project: `siskeu-hkbp-hutaraja`.
 3. Buat password database yang kuat, pilih wilayah hosting terdekat (misal: **Singapore**).
 4. Tunggu proses provisioning selesai (~1-2 menit).
 
@@ -65,15 +65,15 @@ Aplikasi web modern, bersih, ramah, dan mobile-first untuk pencatatan keuangan m
 ```bash
 git init
 git add .
-git commit -m "feat: inisialisasi SIKU HKBP Hutaraja Fase 1"
+git commit -m "feat: inisialisasi SISKEU HKBP Hutaraja Fase 1"
 git branch -M main
-git remote add origin https://github.com/username/siku-hkbp-hutaraja.git
+git remote add origin https://github.com/username/siskeu-hkbp-hutaraja.git
 git push -u origin main
 ```
 
 ### 6. Deploy ke Vercel
 1. Buka [vercel.com](https://vercel.com) dan login dengan akun GitHub Anda.
-2. Klik **Add New...** → **Project**, lalu impor repositori `siku-hkbp-hutaraja`.
+2. Klik **Add New...** → **Project**, lalu impor repositori `siskeu-hkbp-hutaraja`.
 3. Pada bagian **Environment Variables**, tambahkan:
    - `VITE_SUPABASE_URL`: URL project Supabase Anda.
    - `VITE_SUPABASE_ANON_KEY`: Anon key Supabase Anda.
@@ -105,7 +105,7 @@ git push -u origin main
    - Admin membuat user baru di Supabase Auth (atau kirim email undangan via **Invite user**).
    - Catat ID user dan masukkan ke tabel `profiles` dengan role `pengurus_kas`.
 2. **Tugaskan ke Kas di Aplikasi**:
-   - Login ke aplikasi SIKU HKBP Hutaraja sebagai **Admin**.
+   - Login ke aplikasi SISKEU HKBP Hutaraja sebagai **Admin**.
    - Masuk ke menu **Data Master** → Tab **Penugasan Pengurus Kas**.
    - Pada formulir "Beri Penugasan Kas Baru":
      1. Pilih **Nama Pengguna**.

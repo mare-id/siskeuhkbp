@@ -232,7 +232,7 @@ export const TransactionImportModal: React.FC<Props> = ({ isOpen, onClose }) => 
       }
     } catch (err) {
       console.error('Parse transaction excel error:', err);
-      setGlobalError('Gagal membaca file Excel. Pastikan menggunakan format .xlsx atau .xls dari template SIKU.');
+      setGlobalError('Gagal membaca file Excel. Pastikan menggunakan format .xlsx atau .xls dari template SISKEU.');
     } finally {
       setIsParsingFile(false);
       if (fileInputRef.current) fileInputRef.current.value = '';

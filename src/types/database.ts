@@ -65,7 +65,7 @@ export type EcclesiasticalRole =
   // Badan Pengawas & Pemeriksa Keuangan Huria (Pasal 7 & 44)
   | 'ketua_badan_audit'
   | 'anggota_badan_audit'
-  // Administrator Sistem SIKU
+  // Administrator Sistem SISKEU
   | 'admin_sistem';
 
 export type KasAccessLevel = 'bendahara' | 'ketua';

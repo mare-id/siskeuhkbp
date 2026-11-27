@@ -1,5 +1,5 @@
 # Panduan Modul Data Pendukung Laporan Pertanggungjawaban (LPJ)
-## SIKU HKBP Ressort Hutaraja (Basis Kas yang Dimodifikasi / ISAK 35)
+## SISKEU HKBP Ressort Hutaraja (Basis Kas yang Dimodifikasi / ISAK 35)
 
 ---
 

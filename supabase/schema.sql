@@ -1,5 +1,5 @@
 -- =============================================================================
--- SIKU HKBP Hutaraja (Sistem Informasi Keuangan HKBP Ressort Hutaraja)
+-- SISKEU HKBP Hutaraja (Sistem Informasi Keuangan HKBP Ressort Hutaraja)
 -- Database Schema for Supabase (PostgreSQL + RLS + Functions + Views + Triggers)
 -- =============================================================================
 

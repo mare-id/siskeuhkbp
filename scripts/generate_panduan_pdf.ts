@@ -16,11 +16,11 @@ const buffer = buildGuidePdfBuffer(settings);
 writeFileSync(pdfPath, buffer);
 console.log(`Generated ${pdfPath} (${buffer.byteLength} bytes)`);
 
-// 2. Sync /BUKU_PANDUAN_SIKU_HKBP_HUTARAJA.md from the same source
+// 2. Sync /BUKU_PANDUAN_SISKEU_HKBP_HUTARAJA.md from the same source
 const chapters = buildGuideChapters(formatRupiah(settings.receipt_required_threshold || 500000));
 const mdLines: string[] = [
   '# BUKU PANDUAN PENGGUNAAN APLIKASI',
-  `## SIKU HKBP - ${settings.church_name.toUpperCase()}`,
+  `## SISKEU HKBP - ${settings.church_name.toUpperCase()}`,
   `**${settings.church_subtext}**`,
   '*Standar: PPKU HKBP 2023 (Sentralisasi 55/45) & Basis Kas Dimodifikasi ISAK 35*',
   '*Rujukan Gerejawi: Aturan & Peraturan HKBP 2002 Amandemen IV*',
@@ -92,6 +92,6 @@ for (const ch of chapters) {
   mdLines.push('');
 }
 
-const mdPath = resolve(process.cwd(), 'BUKU_PANDUAN_SIKU_HKBP_HUTARAJA.md');
+const mdPath = resolve(process.cwd(), 'BUKU_PANDUAN_SISKEU_HKBP_HUTARAJA.md');
 writeFileSync(mdPath, mdLines.join('\n'), 'utf8');
 console.log(`Synced ${mdPath}`);

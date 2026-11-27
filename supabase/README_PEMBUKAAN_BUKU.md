@@ -1,10 +1,10 @@
 # Panduan Modul Saldo Awal dan Pembukaan Buku
-## SIKU HKBP Ressort Hutaraja (Sistem Informasi Keuangan HKBP Ressort Hutaraja)
+## SISKEU HKBP Ressort Hutaraja (Sistem Informasi Keuangan HKBP Ressort Hutaraja)
 
 ---
 
 ### 1. Latar Belakang & Filosofi Pembukuan
-Sebelum implementasi sistem SIKU, pencatatan keuangan HKBP Ressort Hutaraja dilakukan secara manual di buku kas fisik oleh masing-masing bendahara seksi/kategorial dan bendahara umum. 
+Sebelum implementasi sistem SISKEU, pencatatan keuangan HKBP Ressort Hutaraja dilakukan secara manual di buku kas fisik oleh masing-masing bendahara seksi/kategorial dan bendahara umum. 
 
 **Prinsip Dasar Pembukaan Buku:**
 1. **Tidak Mengimpor Transaksi Lama**: Transaksi historis tahun-tahun sebelumnya tidak dipindahkan satu per satu ke dalam sistem database.

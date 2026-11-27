@@ -748,7 +748,7 @@ export async function downloadTransactionExcelTemplate(ctx: TransactionTemplateC
   const todayStr = getTodayYmd();
 
   const guideLines: Array<[string, string]> = [
-    ['PANDUAN IMPOR TRANSAKSI', `SIKU ${ctx.settings.church_name || 'HKBP Hutaraja'} (Sheet ini TIDAK ikut diimpor, hanya contoh pengisian)`],
+    ['PANDUAN IMPOR TRANSAKSI', `SISKEU ${ctx.settings.church_name || 'HKBP Hutaraja'} (Sheet ini TIDAK ikut diimpor, hanya contoh pengisian)`],
     ['1. Aturan Tanggal Seragam', 'Semua kolom tanggal pada sheet Transaksi_Kas & Transfer_Antar_Kas dikunci agar format seragam YYYY-MM-DD (contoh: 2026-11-19).'],
     ['2. Penggunaan Dropdown', 'Klik sel lalu pilih panah dropdown. Jangan mengubah teks sheet Referensi_Dropdown agar daftar pilihan tetap akurat.'],
     ['3. Pemasukan / Pengeluaran 1 Pos', 'Pilih Mode Input = "1 Pos Kas". Untuk Pemasukan, tentukan Status Sentralisasi ("Sentralisasi (45/55)" atau "Non-Sentralisasi (100%)"). Jika Non-Sentralisasi, pilih Dasar Pengecualian.'],

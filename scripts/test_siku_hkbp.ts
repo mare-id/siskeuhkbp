@@ -2,7 +2,7 @@
  * @license
  * SPDX-License-Identifier: Apache-2.0
  * 
- * Comprehensive Test Suite for SIKU HKBP (Sistem Informasi Keuangan Huria HKBP)
+ * Comprehensive Test Suite for SISKEU HKBP (Sistem Informasi Keuangan Huria HKBP)
  * Tests PPKU Sentralisasi, RBAC Tata Gereja, Saldo Kas, and Validation Rules.
  */
 
@@ -44,7 +44,7 @@ function assert(condition: boolean, name: string, message?: string) {
 }
 
 console.log('\n=============================================================');
-console.log(' PENGUJIAN KOMPREHENSIF APLIKASI SIKU HKBP (PPKU SENTRALISASI)');
+console.log(' PENGUJIAN KOMPREHENSIF APLIKASI SISKEU HKBP (PPKU SENTRALISASI)');
 console.log('=============================================================\n');
 
 // -------------------------------------------------------------

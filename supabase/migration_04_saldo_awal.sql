@@ -1,5 +1,5 @@
 -- =============================================================================
--- SIKU HKBP Hutaraja - Migration 04: Saldo Awal & Pembukaan Buku
+-- SISKEU HKBP Hutaraja - Migration 04: Saldo Awal & Pembukaan Buku
 -- =============================================================================
 -- Migrasi ini aman dijalankan di atas schema.sql tanpa merusak atau menghapus tabel lama.
 -- Modul Pembukaan Buku mencatat saldo pindahan 31 Desember dari buku manual gereja

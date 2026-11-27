@@ -1,5 +1,5 @@
 # BUKU PANDUAN PENGGUNAAN APLIKASI
-## SIKU HKBP - HKBP RESSORT HUTARAJA
+## SISKEU HKBP - HKBP RESSORT HUTARAJA
 **Ressort Khusus - Distrik V Sumatera Timur**
 *Standar: PPKU HKBP 2023 (Sentralisasi 55/45) & Basis Kas Dimodifikasi ISAK 35*
 *Rujukan Gerejawi: Aturan & Peraturan HKBP 2002 Amandemen IV*
@@ -26,8 +26,8 @@
 ## BAB 01: Landasan Hukum, Aturan PPKU 2023 & Pemisahan Tugas
 *Acuan Aturan Peraturan HKBP, Sentralisasi Keuangan 55/45, Basis Kas Dimodifikasi ISAK 35, dan Matriks Wewenang*
 
-### 1.1 Prinsip Dasar Pembukuan SIKU HKBP
-Aplikasi SIKU dirancang mengikuti Aturan & Peraturan HKBP 2002 Amandemen IV, Pedoman Pengelolaan Keuangan Umum (PPKU) HKBP 2023, serta penyajian laporan keuangan organisasi nirlaba keagamaan ISAK 35.
+### 1.1 Prinsip Dasar Pembukuan SISKEU HKBP
+Aplikasi SISKEU dirancang mengikuti Aturan & Peraturan HKBP 2002 Amandemen IV, Pedoman Pengelolaan Keuangan Umum (PPKU) HKBP 2023, serta penyajian laporan keuangan organisasi nirlaba keagamaan ISAK 35.
 
 - Sentralisasi Keuangan (55% BPSK / 45% Huria): Setiap penerimaan objek sentralisasi otomatis dipecah oleh aplikasi menjadi 45% masuk ke Kas Huria dan 55% langsung terakumulasi ke Kas Sentralisasi (BPSK) untuk disetor paling lambat H+3 melalui Virtual Account BPSK HKBP.
 - Non-Sentralisasi (100% Lokal): Penerimaan khusus seperti Pembangunan Fisik Lokal, Diakonia Sosial/Duka (Gariana), Beasiswa (Dana Belajar), dan Dana Transitoris/Titipan masuk 100% ke kas lokal dengan memilih Dasar Pengecualian.
@@ -35,9 +35,9 @@ Aplikasi SIKU dirancang mengikuti Aturan & Peraturan HKBP 2002 Amandemen IV, Ped
 - Kewajiban Bukti Nota (Rp 500.000): Setiap pengeluaran bernilai sama dengan atau di atas Rp 500.000 wajib melampirkan foto/PDF kuitansi atau nota sah (tersimpan aman secara privat di Google Drive gereja).
 
 ### 1.2 Matriks Pemisahan Tugas & Batasan Pengendalian Internal
-*Pembagian wewenang 7 peran utama di aplikasi SIKU HKBP*
+*Pembagian wewenang 7 peran utama di aplikasi SISKEU HKBP*
 
-| Peran di SIKU | Tugas & Menu Utama | Batasan Kontrol Internal |
+| Peran di SISKEU | Tugas & Menu Utama | Batasan Kontrol Internal |
 | :--- | :--- | :--- |
 | Bendahara Umum | Catat transaksi, Impor Excel, Pelean Taon, Transfer, Pembukaan Buku, APBG, Data LPJ, Tutup Buku, Setoran BPSK, Laporan Semester & LPJ ISAK 35. | Dilarang merangkap Badan Audit; transaksi yang sudah Disetujui dikoreksi memakai Pembalik (Reversal). |
 | Bendahara Kas / Seksi | Input transaksi & Impor Excel khusus pada kas yang ditugaskan, ajukan transfer kas seksi, kelola panjar & aset seksi, lihat Warta & Rekap Pelean Taon. | Hanya dapat mengakses kas miliknya; transaksi wajib disetujui Ketua Kas sebelum mengubah saldo resmi. |
@@ -110,7 +110,7 @@ Sebelum bendahara mulai mencatat transaksi harian, Administrator bersama Bendaha
 2. Ketika pelatihan benar-benar selesai menjelang 1 Januari 2027, salin isi file "/supabase/RESET_BERSIH_MULAI_2027.sql".
 3. Buka Supabase Dashboard -> SQL Editor -> New Query -> tempel skrip SQL tersebut -> klik "Run".
 4. Buka folder Google Drive bukti transaksi -> hapus manual semua file foto/PDF contoh hasil latihan.
-5. Refresh browser aplikasi SIKU: pastikan di Data Master -> Tahun Anggaran sudah aktif di T.A. 2027 dan akun pengguna/kas/rekening/keluarga jemaat tetap utuh.
+5. Refresh browser aplikasi SISKEU: pastikan di Data Master -> Tahun Anggaran sudah aktif di T.A. 2027 dan akun pengguna/kas/rekening/keluarga jemaat tetap utuh.
 
 **Hasil:** Seluruh transaksi, saldo awal 2026, audit trail, dan laporan latihan terhapus bersih; tahun operasional bergeser resmi ke 2027-01-01 sementara seluruh data master pengurus dan jemaat tetap aman.
 

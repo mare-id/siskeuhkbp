@@ -162,7 +162,7 @@ export const UserGuidePage: React.FC = () => {
         <div className="flex flex-col lg:flex-row lg:items-start justify-between gap-5">
           <div className="space-y-2 max-w-2xl">
             <div className="text-xs font-medium text-slate-300 flex flex-wrap items-center gap-2">
-              <span>Dokumentasi Operasional SIKU</span>
+              <span>Dokumentasi Operasional SISKEU</span>
               <span aria-hidden="true">·</span>
               <span>{settings.church_name || 'HKBP Hutaraja'}</span>
               <span aria-hidden="true">·</span>

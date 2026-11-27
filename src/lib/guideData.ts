@@ -86,9 +86,9 @@ export function buildGuideChapters(receiptThresholdText: string): GuideChapterDa
         'ppku 2023 sentralisasi 55 45 bpsk isak 35 aturan hkbp peran hak akses independensi audit dasar hukum',
       sections: [
         {
-          heading: '1.1 Prinsip Dasar Pembukuan SIKU HKBP',
+          heading: '1.1 Prinsip Dasar Pembukuan SISKEU HKBP',
           intro:
-            'Aplikasi SIKU dirancang mengikuti Aturan & Peraturan HKBP 2002 Amandemen IV, Pedoman Pengelolaan Keuangan Umum (PPKU) HKBP 2023, serta penyajian laporan keuangan organisasi nirlaba keagamaan ISAK 35.',
+            'Aplikasi SISKEU dirancang mengikuti Aturan & Peraturan HKBP 2002 Amandemen IV, Pedoman Pengelolaan Keuangan Umum (PPKU) HKBP 2023, serta penyajian laporan keuangan organisasi nirlaba keagamaan ISAK 35.',
           bullets: [
             'Sentralisasi Keuangan (55% BPSK / 45% Huria): Setiap penerimaan objek sentralisasi otomatis dipecah oleh aplikasi menjadi 45% masuk ke Kas Huria dan 55% langsung terakumulasi ke Kas Sentralisasi (BPSK) untuk disetor paling lambat H+3 melalui Virtual Account BPSK HKBP.',
             'Non-Sentralisasi (100% Lokal): Penerimaan khusus seperti Pembangunan Fisik Lokal, Diakonia Sosial/Duka (Gariana), Beasiswa (Dana Belajar), dan Dana Transitoris/Titipan masuk 100% ke kas lokal dengan memilih Dasar Pengecualian.',
@@ -99,8 +99,8 @@ export function buildGuideChapters(receiptThresholdText: string): GuideChapterDa
         {
           heading: '1.2 Matriks Pemisahan Tugas & Batasan Pengendalian Internal',
           table: {
-            caption: 'Pembagian wewenang 7 peran utama di aplikasi SIKU HKBP',
-            headers: ['Peran di SIKU', 'Tugas & Menu Utama', 'Batasan Kontrol Internal'],
+            caption: 'Pembagian wewenang 7 peran utama di aplikasi SISKEU HKBP',
+            headers: ['Peran di SISKEU', 'Tugas & Menu Utama', 'Batasan Kontrol Internal'],
             rows: [
               [
                 'Bendahara Umum',
@@ -229,7 +229,7 @@ export function buildGuideChapters(receiptThresholdText: string): GuideChapterDa
                 'Ketika pelatihan benar-benar selesai menjelang 1 Januari 2027, salin isi file "/supabase/RESET_BERSIH_MULAI_2027.sql".',
                 'Buka Supabase Dashboard -> SQL Editor -> New Query -> tempel skrip SQL tersebut -> klik "Run".',
                 'Buka folder Google Drive bukti transaksi -> hapus manual semua file foto/PDF contoh hasil latihan.',
-                'Refresh browser aplikasi SIKU: pastikan di Data Master -> Tahun Anggaran sudah aktif di T.A. 2027 dan akun pengguna/kas/rekening/keluarga jemaat tetap utuh.',
+                'Refresh browser aplikasi SISKEU: pastikan di Data Master -> Tahun Anggaran sudah aktif di T.A. 2027 dan akun pengguna/kas/rekening/keluarga jemaat tetap utuh.',
               ],
               result:
                 'Seluruh transaksi, saldo awal 2026, audit trail, dan laporan latihan terhapus bersih; tahun operasional bergeser resmi ke 2027-01-01 sementara seluruh data master pengurus dan jemaat tetap aman.',

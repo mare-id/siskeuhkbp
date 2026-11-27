@@ -35,7 +35,7 @@ function drawRunningHeader(doc: jsPDF, churchName: string) {
   doc.setFont('helvetica', 'normal');
   doc.setFontSize(8);
   doc.setTextColor(100, 116, 139);
-  doc.text(sanitizePdfText(`Buku Panduan SIKU HKBP - ${churchName}`), MARGIN_L, 10);
+  doc.text(sanitizePdfText(`Buku Panduan SISKEU HKBP - ${churchName}`), MARGIN_L, 10);
   doc.text('PPKU HKBP 2023 & ISAK 35', PAGE_W - MARGIN_R, 10, { align: 'right' });
   doc.setDrawColor(226, 232, 240);
   doc.setLineWidth(0.3);
@@ -283,7 +283,7 @@ export function createGuidePdfDocument(settings: AppSettings): jsPDF {
   doc.text('BUKU PANDUAN PENGGUNAAN APLIKASI', 105, y + 10, { align: 'center' });
   doc.setFontSize(11);
   doc.setTextColor(251, 191, 36);
-  doc.text('SIKU HKBP - SISTEM INFORMASI KEUANGAN HURIA', 105, y + 17, { align: 'center' });
+  doc.text('SISKEU HKBP - SISTEM INFORMASI KEUANGAN HURIA', 105, y + 17, { align: 'center' });
 
   doc.setFont('helvetica', 'normal');
   doc.setFontSize(8.5);
@@ -577,7 +577,7 @@ export function createGuidePdfDocument(settings: AppSettings): jsPDF {
     doc.setFont('helvetica', 'normal');
     doc.setFontSize(7.8);
     doc.setTextColor(100, 116, 139);
-    doc.text(sanitizePdfText(`${churchName} - Panduan Operasional SIKU HKBP`), MARGIN_L, PAGE_H - 8.5);
+    doc.text(sanitizePdfText(`${churchName} - Panduan Operasional SISKEU HKBP`), MARGIN_L, PAGE_H - 8.5);
     doc.text(`Halaman ${p} dari ${totalPages}`, PAGE_W - MARGIN_R, PAGE_H - 8.5, { align: 'right' });
   }
 

@@ -1,5 +1,5 @@
 -- =============================================================================
--- SIKU HKBP Hutaraja - Migration 03b: Modul Badan Audit Huria (Internal Audit)
+-- SISKEU HKBP Hutaraja - Migration 03b: Modul Badan Audit Huria (Internal Audit)
 -- =============================================================================
 -- Migrasi ini aman dijalankan di atas schema.sql, migration_04_saldo_awal.sql,
 -- dan migration_03a_data_lpj.sql tanpa merusak fitur dan data sebelumnya.
@@ -907,7 +907,7 @@ insert into public.audit_engagements (
   2026,
   'opening',
   'Pemeriksaan Saldo Awal & Pembukaan Buku 2026',
-  'Pemeriksaan keabsahan saldo pindahan per 31 Desember 2025 dari buku kas manual gereja ke sistem SIKU',
+  'Pemeriksaan keabsahan saldo pindahan per 31 Desember 2025 dari buku kas manual gereja ke sistem SISKEU',
   'completed',
   '2026-01-02',
   '2026-01-15'

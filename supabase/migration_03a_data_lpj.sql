@@ -1,5 +1,5 @@
 -- =============================================================================
--- SIKU HKBP Hutaraja - Migration 03a: Data Pendukung Laporan Pertanggungjawaban (LPJ)
+-- SISKEU HKBP Hutaraja - Migration 03a: Data Pendukung Laporan Pertanggungjawaban (LPJ)
 -- Basis Kas yang Dimodifikasi (Modified Cash Basis) - Mengacu ISAK 35
 -- =============================================================================
 -- Migrasi ini aman dijalankan di atas schema.sql dan migration_04_saldo_awal.sql.
@@ -892,7 +892,7 @@ values (
   '1. Pengakuan Penerimaan: Pelean, persembahan perpuluhan, dan ucapan syukur diakui saat kas/bank diterima. 2. Pengakuan Pengeluaran: Beban pelayanan dan operasional diakui saat kas dikeluarkan. 3. Klasifikasi Kas Terpisah: Setiap seksi/sektor mengelola kas dan pembukuan mandiri dengan pengawasan Majelis Huria.',
   'Pos Pelean Minggu I-V dan Pelean Perjamuan Kudus disetorkan ke rekening BRI Huria. Saldo Kas Pembangunan dikhususkan untuk kelanjutan proyek renovasi fisik.',
   'Realisasi anggaran dievaluasi per triwulan dalam Rapat Majelis Huria. Varians di atas 10% wajib dilaporkan secara tertulis dalam LPJ tahunan.',
-  'Tahun 2026 merupakan tahun tindak lanjut Pesta Jubileum dan dimulainya digitalisasi pelaporan keuangan transparan SIKU HKBP Hutaraja.',
+  'Tahun 2026 merupakan tahun tindak lanjut Pesta Jubileum dan dimulainya digitalisasi pelaporan keuangan transparan SISKEU HKBP Hutaraja.',
   'Dana Terikat meliputi Kas Diakonia Sosial (santunan duka dan lansia) serta Kas Pembangunan (menara lonceng). Dana ini tidak dapat dialihkan untuk belanja operasional umum tanpa persetujuan Rapat Huria.',
   'Hingga tanggal penutupan laporan, tidak terdapat kejadian luar biasa setelah tanggal pelaporan yang mempengaruhi kelangsungan pembukuan.'
 )
